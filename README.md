@@ -51,7 +51,7 @@
 - ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811.svg?style=for-the-badge&logo=Power%20BI&logoColor=black)
 
 ## 📈 GitHub 통계
-![GitHub 통계](https://github-readme-stats.vercel.app/api?username=aosdbfc&show_icons=true&theme=radical)
+![GitHub 통계](https://github-stats-extended.vercel.app/api?username=aosdbfc&show_icons=true&theme=radical)
 
 ## 📫 연락처
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aosdbfc@ajou.ac.kr)
