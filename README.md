@@ -8,7 +8,7 @@
 - 데이터 마이닝
 - 통계적 분석
 - 자연어 처리
-- Continual Learning 
+- Meta Learning / Few-shot Learning
 
 ## 💻 기술 스택
 
